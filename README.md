@@ -20,10 +20,11 @@
 
 ---
 
-### GitHub Snapshot
+### Connect With Me
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AhmedAbdelrhman74ii&show_icons=true&bg_color=0d1117&title_color=f59e0b&icon_color=f97316&text_color=e6edf3&border_color=30363d&hide_border=false)](https://github.com/AhmedAbdelrhman74ii)
+[![Facebook](https://img.shields.io/badge/Facebook-0D1117?style=for-the-badge&logo=facebook&logoColor=F59E0B)](https://www.facebook.com/share/1Q1TtJ2ZY5/)
+[![Instagram](https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=F97316)](https://www.instagram.com/ahmed_abdilrhman?bqrl=MTlrY2lmdnZ5NjB4dw==)
 
 </div>
